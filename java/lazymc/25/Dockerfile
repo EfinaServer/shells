@@ -19,7 +19,7 @@ RUN apk add --no-cache curl; \
     find /tmp -maxdepth 2 -name "lazymc" -type f -exec cp {} /usr/local/bin/lazymc \;
 
 # ── Stage 2: final ────────────────────────────────────────────────
-FROM ghcr.io/pelican-eggs/yolks:java_25@sha256:6fceb622ed4913ebe950012b95d841c6f71e13b69fdb7f7f5374dc86e5d35d2c
+FROM ghcr.io/pelican-eggs/yolks:java_25@sha256:b53bfae07e6012751233fd7da8f5446a3e6229a6a363418c597513a58d73c789
 
 COPY --from=downloader --chmod=755 /usr/local/bin/lazymc /usr/local/bin/lazymc
 
